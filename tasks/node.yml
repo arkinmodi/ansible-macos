@@ -13,6 +13,7 @@
 
     npm_packages:
       - "@ansible/ansible-language-server"
+      - "@opencode/cli"
       - "@tailwindcss/language-server"
       - corepack
       - graphql-language-service-cli
