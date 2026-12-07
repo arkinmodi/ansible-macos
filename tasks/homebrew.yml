@@ -48,6 +48,7 @@
       - ghostty
       - google-chrome
       - iterm2
+      - t3-code@nightly
       - the-unarchiver
       - vlc
 
