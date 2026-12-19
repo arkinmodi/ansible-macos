@@ -5,9 +5,9 @@
 - name: Ensure Eclipse JDT Language Server & Purge Old Versions
   vars:
     # https://download.eclipse.org/jdtls/milestones
-    jdtls_version: 1.61.0
-    jdtls_archive_name: jdt-language-server-{{ jdtls_version }}-202609031315  # yamllint disable-line rule:line-length
-    jdtls_sha256: 338e7e73d61836651ba2453919a0d34fa763eb4e7c03342092309bffb8934c64  # yamllint disable-line rule:line-length
+    jdtls_version: 1.64.0
+    jdtls_archive_name: jdt-language-server-{{ jdtls_version }}-202612071418  # yamllint disable-line rule:line-length
+    jdtls_sha256: 3621cbc4649c676873676bfde8bcf07bf3ed08da19e04bd98ab8aff5debdf6fd  # yamllint disable-line rule:line-length
     jdtls_opt_dir: "{{ java_opt_dir }}/jdtls-{{ jdtls_version }}"
     jdtls_install_dir: "{{ jdtls_opt_dir }}/{{ jdtls_archive_name }}"
   block:
