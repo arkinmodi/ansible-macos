@@ -43,10 +43,10 @@
             is_primary_jdk: false
 
           # https://github.com/corretto/corretto-17/releases
-          - java_version: 17.0.20
-            jdk_version: 17.0.20.12.1
-            jdk_sha256: 0452dc114b8b651324f4416489861b84f3085746e4303ffa5349d6531d7f92e5  # yamllint disable-line rule:line-length
-            jdk_archive_name: amazon-corretto-17.0.20.12.1-macosx-aarch64
+          - java_version: 17.0.21.1
+            jdk_version: 17.0.21.1.2
+            jdk_sha256: 111f743800958e4b013f46a53c7f86dd43a0815a0ca8407a52ed699d2d855b60  # yamllint disable-line rule:line-length
+            jdk_archive_name: amazon-corretto-17.0.21.1.2-macosx-aarch64
             is_primary_jdk: false
 
     - name: Eclipse JDT Language Server
