@@ -29,10 +29,10 @@
         # https://aws.amazon.com/corretto
         jdk_metadata:
           # https://github.com/corretto/corretto-25/releases
-          - java_version: 25.0.4
-            jdk_version: 25.0.4.10.1
-            jdk_sha256: ee05ff1a6a459be34c4e504a206b0cae7c77e42c58424a08408b76c451bdd4ef  # yamllint disable-line rule:line-length
-            jdk_archive_name: amazon-corretto-25.0.4.10.1-macosx-aarch64
+          - java_version: 25.0.5.1
+            jdk_version: 25.0.5.1.2
+            jdk_sha256: e81e71c375ae39b85f509d31d17e74edc8e4fd7277c375c7b4b77fe26f73f233  # yamllint disable-line rule:line-length
+            jdk_archive_name: amazon-corretto-25.0.5.1.2-macosx-aarch64
             is_primary_jdk: true
 
           # https://github.com/corretto/corretto-21/releases
