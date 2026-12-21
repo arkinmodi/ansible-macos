@@ -14,9 +14,21 @@
 
 - name: Build vscode-java-test
   when: clone.before != clone.after
-  ansible.builtin.command:
-    cmd: |
-      npm install
-      npm run build-plugin
-    chdir: "{{ java_opt_dir }}/vscode-java-test"
-  changed_when: true
+  block:
+    - name: Clean vscode-java-test Repository  # noqa: command-instead-of-module
+      ansible.builtin.command:
+        argv:
+          - git
+          - -C={{ java_opt_dir }}/vscode-java-test
+          - clean
+          - -ffxd
+      register: result
+      changed_when: result.stdout != ""
+
+    - name: Build vscode-java-test
+      ansible.builtin.command:
+        cmd: |
+          npm install
+          npm run build-plugin
+        chdir: "{{ java_opt_dir }}/vscode-java-test"
+      changed_when: true
